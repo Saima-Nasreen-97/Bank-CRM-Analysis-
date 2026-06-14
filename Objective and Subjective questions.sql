@@ -31,6 +31,9 @@ SELECT*FROM exitcustomer;
 SELECT*FROM gender;
 SELECT*FROM geography;
 
+
+---------------------------------------------------------------------------------- OBJECTIVE QUESTIONS -----------------------------------------------------------------------------------------------------------------
+
 -- OBJECTIVE QUESTION -- 1.	What is the distribution of account balances across different regions?
 SELECT
     g.GeographyLocation AS Region,
@@ -564,6 +567,9 @@ SELECT *
 FROM Bank_Churn
 WHERE IsActiveMember = 0     -- Inactive
   AND Exited = 0;            -- But still marked as "Not Exited"
+
+---------------------------------------------------------------------------------- SUBJECTIVE QUESTIONS -----------------------------------------------------------------------------------------------------------------
+
 
 
 -- SUBJECTIVE QUESTION 1 	Customer Behavior Analysis: What patterns can be observed in the spending habits of long-term customers compared to new customers, 
